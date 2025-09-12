@@ -52,21 +52,21 @@
 # else:
 #     print("c is greater")
 
-# n=int(input("Enter the number 1 to 4:"))
-# if n == 1:
-#     a=int(input("Enter the number:"))
-#     b=int(input("Enter the number:"))
-#     print("add the number" ,a + b)
-# elif n == 2:
-#     a=int(input("Enter the number:"))
-#     b=int(input("Enter the number:"))
-#     print("add the number", a - b)
-# elif n == 3:
-#     a=int(input("Enter the number:"))
-#     b=int(input("Enter the number:"))
-#     print("add the number", a * b)
-# else:
-#     print("inavalid")
+n=int(input("Enter the number 1 to 4:"))
+if n == 1:
+    a=int(input("Enter the number:"))
+    b=int(input("Enter the number:"))
+    print("add the number" ,a + b)
+elif n == 2:
+    a=int(input("Enter the number:"))
+    b=int(input("Enter the number:"))
+    print("add the number", a - b)
+elif n == 3:
+    a=int(input("Enter the number:"))
+    b=int(input("Enter the number:"))
+    print("add the number", a * b)
+else:
+    print("inavalid")
 
 
     

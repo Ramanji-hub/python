@@ -74,19 +74,21 @@
 #         print("Nothing")
 
 #implement a userid and password.
-userid="Ramanji"
-passwordid="ram@123"
-attempts=3
-while attempts > 0:
-    personid=input("Enter the person id")
-    personpasword=input("Enter the password ")
-    if userid==personid and passwordid==personpasword:
-        print("login sucessfully")
-        break
-    else:
-        print("login fail")
-        attempts-=1
-    if attempts > 0:
-            print(f"Attempts left: {attempts}")
-    else:
-            print("No attempts left. Account locked.")
+# userid="Ramanji"
+# passwordid="ram@123"
+# attempts=3
+# while attempts > 0:
+#     personid=input("Enter the person id")
+#     personpasword=input("Enter the password ")
+#     if userid==personid and passwordid==personpasword:
+#         print("login sucessfully")
+#         break
+#     else:
+#         print("login fail")
+#         attempts-=1
+#     if attempts > 0:
+#             print(f"Attempts left: {attempts}")
+#     else:
+#             print("No attempts left. Account locked.")
+# string="ramanji"
+# print(string[0:3:2])

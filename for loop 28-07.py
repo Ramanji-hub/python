@@ -128,7 +128,7 @@
 
 # n=5
 # for i in range(n):
-#     for j in range(i,n-1):
+#     for j in range(i, n-1):
 #         print("*",end=" ")
 #     print()
 
@@ -162,11 +162,8 @@
 
 #Find the sum of digits of a number (e.g., 123 → 1+2+3=6).
 # sum=0
-# num=int(input("Enter the number:"))
-# while num>0:
-#     digit=num%10
-#     sum+=digit
-#     num=num//10
+# n=int(input("Enter the number:"))
+# sum=(n * (n +1))//2
 # print(sum)
 
 #Find all the prime numbers between 1 and 100
@@ -223,12 +220,12 @@
 #     i+=1
 
 #Find the greatest common divisor (GCD) of two numbers.
-# gcd=1
+#gcd=1
 # num1=int(input("Enter the number1:"))
 # num2=int(input("Enter the number2:"))
 # for i in range(1 ,(min(num1,num2))+ 1):
 #     if num1%i==0 and num2%i==0:
-#         gcd=i
+#         #gcd=i
 #         print(i)
 #Count the number of words in a sentence.
 # count=0

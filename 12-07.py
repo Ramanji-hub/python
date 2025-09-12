@@ -14,7 +14,7 @@
 
 #Arthematic Operators => +,_, *, /,//,**,%
 #BODMAS rule 
-#print(3**0)
+print(3**0)
   
 #/, //, %
 #num1,num2=(10,0)

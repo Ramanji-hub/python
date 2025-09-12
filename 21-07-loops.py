@@ -28,7 +28,7 @@
 
 # str1="ramanji"
 # for i in str1:
-#     print(i, end="")
+#     print(i, end="   ")
 
 # dict={"ramanji":1,'Venkat':2,"ram":3}
 # for i in dict:
@@ -93,7 +93,7 @@
 #     print(n,"*", i,"=",n*i)
 
 # for i in range(1,1000):
-#     print(i'.')
+#     print(f"{i}." ,end="")
 # total=0
 # for i in range(1,11):
 #     total += i
@@ -118,7 +118,7 @@
 # for i in range(1, 101):
 #     print(i)
 
-# Write a program to print the sum of the first n natural numbers. (n*n+1/ 2)
+#Write a program to print the sum of the first n natural numbers. (n*n+1/ 2)
 # n=int(input("Enter the number"))
 # sum=(n*n+1) //2
 # print(sum)
@@ -157,7 +157,7 @@
 #     digit=n%10
 #     reverse=reverse*10+digit
 #     n=n//10
-# print(reversed)
+# print(reverse)
 
 
 #Write a program to count the number of digits in a given number using a while loop
@@ -165,7 +165,7 @@
 # number=1223
 # while number>0:
 #    count+=1
-#    number=number//10
+#    +number=number//10
 # print(count)
 
 
@@ -183,15 +183,16 @@
 
 # n=int(input("Enter the the terms:"))
 # a,b=0,1
-# count=0
-# while count<n:
+# #count=0
+# while n>0:
 #     print(a, end=" ")
     
 #     next=a+b
 #     a=b
 #     b=next
-#     count+=1
-# print(count)
+#     n-=1
+    #count+=1
+#print(n)
     
 
 # print(ord('b'))
@@ -389,10 +390,10 @@
 # Set the correct password
 # correct_password = "secret123"
 
-# # Maximum number of attempts
+# # # Maximum number of attempts
 # max_attempts = 3
 
-# # Loop to give user 3 attempts
+# # # Loop to give user 3 attempts
 # for attempt in range(1, max_attempts + 1):
 #     password = input("Enter your password: ")
 
@@ -420,7 +421,7 @@
 
 # num1=1
 # while num1<=11:
-#      for roll_no in range(1,31):
+#     for roll_no in range(1,31):
 #           if num1 % 3==0 and roll_no%7==0:
 #                 print("num1",num1, "roll no", roll_no)
 #     num1+=1
@@ -432,9 +433,10 @@
 
 
 #     
-# for j in range(1,13):
-#     for i in range(1,21):
-#         print(j,"X",i,"=",j*i)
+for j in range(1,13):
+    for i in range(1,21):
+        print(j,"X",i,"=",j*i)
+    print()
 
     
 

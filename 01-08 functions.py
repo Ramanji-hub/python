@@ -182,7 +182,7 @@
 #         if i ==9:
 #             return 
 #     return 55
-# print(check_ur_knowledge(22))
+# print(check_ur_knowledge(71))
 
 # def number(num1):
 #     if num1>0:
@@ -217,8 +217,8 @@
 #         print("Even")
 #     else:
 #         print("odd")
-# result=check_num(51)
-# print(result)
+# check_num(26)
+
 
 # def check_num(num1):
 #     return ("even") if num1%2==0 else ("odd")
@@ -235,6 +235,7 @@
 # def check_results(marks):
 #     return "pass" if marks>=40 else "fail"
 # print(check_results(45))
+
 # def simple_calc(num1,num2,op):
 #     if op == "+":
 #         print(num1+num2)
@@ -268,8 +269,8 @@
 #         return "leap year"
 #     else:
 #         return "not a leap year"
-# result=check_year(2016)
-# print(result)
+# print(check_year(2016))
+
 # i=1
 # while i<=100:
 #     print(i)
@@ -340,30 +341,30 @@
 # else:
 #     print("not armstrong number")
 
-def num(n):
-    original=n
-    digit=len(str(original))
-    sum=0
-    while n>0:
-        rem=n%10
-        sum+=rem**digit
-        n=n//10
-    if sum==original:
-        print("Armstrong")
-    else:
-        print("Not armstrong")
-num(153)
+# def num(n):
+#     original=n
+#     digit=len(str(original))
+#     sum=0
+#     while n>0:
+#         rem=n%10
+#         sum+=rem**digit
+#         n=n//10
+#     if sum==original:
+#         print("Armstrong")
+#     else:
+#         print("Not armstrong")
+# num(153)
 
-start=100
-end=500
-for num in range(start, end + 1):
+# start=100
+# end=500
+# for num in range(start, end + 1):
     
-    digit = len(str(num))
-    sum=0
-    for rem in str(num):
-        sum+=int(rem)** digit
-    if sum==num:
-        print(num)
+#     digit = len(str(num))
+#     sum=0
+#     for rem in str(num):
+#         sum+=int(rem)** digit
+#     if sum==num:
+#         print(num)
 
 
 

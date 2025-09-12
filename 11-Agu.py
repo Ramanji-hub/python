@@ -1,10 +1,10 @@
 #Prime number =
 #2, 3, 5, 7, 11, 13, 17, 19, 23
 
-num1 = int(input('Enter a number')) #19
+num1 = int(input('Enter a number')) 
 
 count = 0
-for i in range(1, num1 + 1): #19
+for i in range(1, num1 + 1): 
     if num1 % i == 0:
         count += 1
 

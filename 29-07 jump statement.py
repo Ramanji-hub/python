@@ -43,10 +43,10 @@
 
 
 #pass
-# num1=10
-# if num1%2==0:
-#     pass
-# else:
-#     print("odd")
+num1=10
+if num1%2==0:
+    print("pass")
+else:
+    print("odd")
 
 

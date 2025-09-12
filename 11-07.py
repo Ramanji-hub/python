@@ -75,19 +75,19 @@
 # print(bool(num))
 # print(None(num))
 
-none=""
-#print(int(none))
-#print(float(none))
-#print(complex(none))
-#print(str(none))
-print(list(none))
-#print(tup(none))
-#print(range(none))
-print(dict(none))
-print(set(none))
-print(frozenset(none))
-print(bool(none))
-print(None)
+# none=""
+# #print(int(none))
+# #print(float(none))
+# #print(complex(none))
+# #print(str(none))
+# print(list(none))
+# #print(tup(none))
+# #print(range(none))
+# print(dict(none))
+# print(set(none))
+# print(frozenset(none))
+# print(bool(none))
+# print(None)
 
 
 

@@ -18,49 +18,49 @@
 # # Input:
 # # 123
 # # Output:
-# # Not Lucky
+# # # Not Lucky
 
-def ticket(num):
-    rev= " "
-    for ch in num:
-        rev= ch + rev
-    if num== num[::-1]:
-            print("lucky ticket")
-    else:
-            print("Not Lucky")
-user_num=input("Enter the ticket number")
-ticket(user_num)
+# def ticket(num):
+#     rev= " "
+#     for ch in num:
+#         rev= ch + rev
+#     if num== num[::-1]:
+#             print("lucky ticket")
+#     else:
+#             print("Not Lucky")
+# user_num=input("Enter the ticket number")
+# ticket(user_num)
 
-# A wizard is teaching you a math spell to calculate the *magic sum* of square numbers.
-# Given a number n, you must find the sum of the squares of all numbers from 1 to n.
-# For example, if n = 3, the result is 1² + 2² + 3² = 14.
-# Input Format
-# A single integer n.
-# Output Format
-# The sum of squares from 1 to n.
-# Constraints
-# 1 ≤ n ≤ 10^4
-# Sample Test Cases
-# Input:
-# 3
-# Output:
-# 14
-# Input:
-# 5
-# Output:
-#55
+# # A wizard is teaching you a math spell to calculate the *magic sum* of square numbers.
+# # Given a number n, you must find the sum of the squares of all numbers from 1 to n.
+# # For example, if n = 3, the result is 1² + 2² + 3² = 14.
+# # Input Format
+# # A single integer n.
+# # Output Format
+# # The sum of squares from 1 to n.
+# # Constraints
+# # 1 ≤ n ≤ 10^4
+# # Sample Test Cases
+# # Input:
+# # 3
+# # Output:
+# # 14
+# # Input:
+# # 5
+# # Output:
+# #55
 
-n=10
-for i in range(1, n+1):
-    square=i*i
-    print(square, end=",")
+# # n=10
+# # for i in range(1, n+1):
+# #     square=i*i
+#     print(square, end=",")
 
-def num(n):
-    for i in range(1, n+1):
-        square=i*i
-        print(square)
-input_num=int(input("Enter the number"))
-num(input_num)
+# def num(n):
+#     for i in range(1, n+1):
+#         square=i*i
+#         print(square)
+# input_num=int(input("Enter the number"))
+# num(input_num)
 
 # You are on a treasure island, and the treasure is buried at a specific location marked by a secret number between 1 and 100.
 # Write a program that keeps asking the player to guess the number until they find it.
@@ -77,33 +77,33 @@ num(input_num)
 # 30
 # 42
 # Output:
-# Try Again!
-# Try Again!
-Treasure Found!
-secret_number=42
-while True:
-    try:
-        guess = int(input("Enter the number"))
-    except ValueError:
-        print("Enter the valid number")
-        continue
+# # Try Again!
+# # Try Again!
+# # Treasure Found!
+# secret_number=42
+# while True:
+#     try:
+#         guess = int(input("Enter the number"))
+#     except ValueError:
+#         print("Enter the valid number")
+#         continue
     
-    if guess == secret_number:
-        print("Treasure found")
-        break
-    else:
-        print("try again")
-def num(n):
-    for i in range(1, n):
-        if i*i>n:
-            break
-        print(i*i)
-num(500)
+#     if guess == secret_number:
+#         print("Treasure found")
+#         break
+#     else:
+#         print("try again")
+# def num(n):
+#     for i in range(1, n):
+#         if i*i>n:
+#             break
+#         print(i*i)
+# num(500)
 
-def cube(n):
-    for i in range(1,n+1):
-        print(i**3)
-n=int(input("Enter the number:"))
-cube(n)
+# def cube(n):
+#     for i in range(1,n+1):
+#         print(i**3)
+# n=int(input("Enter the number:"))
+# cube(n)
 
 

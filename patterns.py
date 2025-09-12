@@ -124,6 +124,111 @@
 # print()
 
 
+# Print a square of * with 4 rows and 4 columns.
+
+# * * * *
+# * * * *
+# * * * *
+# * * * *
+
+# n=4
+# for i in range(1, n+1):
+#     for j in range(n):
+#         print("*", end="")
+#     print()
 
 
+# Right Triangle
+
+# Print a right-angled triangle of *.
+
+# *
+# * *
+# * * *
+# * * * *
+# n=4
+# for i in range(1,n+1):
+#     for j in range(i):
+#         print("*", end=" ")
+#     print()
+
+# question 3: Inverted Right Triangle
+# * * * *
+# * * *
+# * *
+# *
+
+# n=4
+# for i in range(1,n+1):
+#     for j in range(i,n+1):
+#         print("*", end=" ")
+#     print()
+
+# Question 4: Number Triangle (Increasing)
+# 1
+# 1 2
+# 1 2 3
+# 1 2 3 4
+
+# n=4
+# for i in range(1,n+1):
+#     for j in range(1,i+1):
+#         print(j, end=" ")
+#     print()
+
+# Question 5: Number Triangle (Row Repeated)
+# 1
+# 2 2
+# 3 3 3
+# 4 4 4 4
+
+# n=4
+# for i in range(1, n+1):
+#     for j in range(i):
+#         print(i, end=" ")
+#     print()
+
+# Question 6: Alphabet Triangle
+# A
+# A B
+# A B C
+# A B C D
+
+
+# n=4
+# for i in range(1, n+1):
+#     ch=65
+#     for j in range(1,i+1):
+#         print(chr(ch), end=" ")
+#         ch+=1
+#     print()
+
+# Question 7: Inverted Alphabet Triangle
+# A B C D
+# A B C
+# A B
+# A
+
+# n=4
+# for i in range(1, n+1):
+#     ch=65
+#     for j in range(i,n+1):
+#         print(chr(ch), end=" ")
+#         ch+=1
+#     print()
+
+
+# question 8: Continuous Numbers
+# 1
+# 2 3
+# 4 5 6
+# 7 8 9 10
+
+# num=1
+# n=4
+# for i in range(1, n+1):
+#     for j in range(1,i+1):
+#         print(num, end=' ')
+#         num+=1
+#     print()
 
