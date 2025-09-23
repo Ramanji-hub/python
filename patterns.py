@@ -232,3 +232,23 @@
 #         num+=1
 #     print()
 
+#pattern of A
+# n = 5
+# for i in range(n):
+#     for j in range(n):
+#         if i == 0 or j == 0 or  i == n-3 or j == (n-1)-1 :
+#             print('*', end=' ')
+#         else:
+#             print("  ",end=" ")
+#     print()
+
+#pattern of A
+def pattern_A(n):
+    for i in range(n):
+        for j in range(n):
+            if i == 0 or j == 0  or i==n-3  or j == (n-1)-1 :
+                print('*', end=' ')
+            else:
+                print("  ",end=" ")
+        print()
+pattern_A(5)
