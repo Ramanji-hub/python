@@ -119,3 +119,18 @@ matrix2=[
 mul_matrix=mul_matrix(matrix1,matrix2)
 print(mul_matrix)
 
+#Transpose Matrix
+list5=[
+     [1,2,3],
+     [4,5,6],
+     [7,8,9]
+]
+for i in range(len(matrix)):
+    for j in range(len(list5[i])):
+        if i < j: #i > j because we can swap bottom of diagonal or upper of diagonal
+            list5[i][j],list5[j][i] = list5[j][i],list5[i][j]
+
+for i in range(len(matrix)):
+    for j in range(len(list5[i])):
+        print(list5[i][j], end=" ")
+    print()
